@@ -1,6 +1,6 @@
 # Legal RAG Assistant ⚖️
 
-A high-precision Retrieval-Augmented Generation (RAG) system engineered specifically for Indonesian legal documents, contracts, and deeds. 
+A high-precision Retrieval-Augmented Generation system engineered specifically for Indonesian legal documents, contracts, and deeds. 
 
 Unlike standard RAG implementations, this system employs **Dynamic Prompting** and **Reciprocal Rank Fusion (RRF)** to differentiate between factual extraction, risk auditing, and legal drafting—effectively eliminating LLM hallucination in critical legal contexts.
 
